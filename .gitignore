@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Системные
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.log
